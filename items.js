@@ -40,9 +40,9 @@ window.ITEMS = [
   },
   {
     number: 5,
-    name: "1900s walnut bookcase cabinet",
+    name: "1900s bookcase cabinet",
     price: 575,
-    description: "Tall two-piece cabinet with arched glass doors, carved grape and leaf details, a long drawer and two paneled doors below.",
+    description: "Tall dark wood cabinet with arched glass doors, carved grape and leaf details, a long drawer and two paneled doors below.",
     photo: "images/item-005.jpg"
   },
   {
