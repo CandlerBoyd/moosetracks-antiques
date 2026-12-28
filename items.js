@@ -37,5 +37,19 @@ window.ITEMS = [
     price: 154,
     description: "Large round metal tub on four claw feet, with side handles and a weathered painted finish. Use it as a planter or holder.",
     photo: "images/item-004.jpg"
+  },
+  {
+    number: 5,
+    name: "1900s walnut bookcase cabinet",
+    price: 575,
+    description: "Tall two-piece cabinet with arched glass doors, carved grape and leaf details, a long drawer and two paneled doors below.",
+    photo: "images/item-005.jpg"
+  },
+  {
+    number: 6,
+    name: "Tall brown and white ginger jar vase",
+    price: 215,
+    description: "Large lidded porcelain jar with hand-painted brown cranes and clouds on a white glaze.",
+    photo: "images/item-006.jpg"
   }
 ];
