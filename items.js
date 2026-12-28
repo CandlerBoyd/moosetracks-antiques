@@ -16,5 +16,26 @@ window.ITEMS = [
     price: 52,
     description: "Antique stoneware table water jug from England. Brown and cream glaze with black lettering and a spout at the base.",
     photo: "images/item-001.jpg"
+  },
+  {
+    number: 2,
+    name: "Ceramic garden stool",
+    price: 54,
+    description: "White crackle-glaze ceramic stool with a raised swirl pattern and pierced openings. Works as a seat or side table.",
+    photo: "images/item-002.jpg"
+  },
+  {
+    number: 3,
+    name: "Framed Clinique Chéron print",
+    price: 75,
+    description: "Framed print of Steinlen's classic French poster for a Paris veterinary clinic, with a woman, cats and dogs. Black frame.",
+    photo: "images/item-003.jpg"
+  },
+  {
+    number: 4,
+    name: "Footed metal planter",
+    price: 154,
+    description: "Large round metal tub on four claw feet, with side handles and a weathered painted finish. Use it as a planter or holder.",
+    photo: "images/item-004.jpg"
   }
 ];
