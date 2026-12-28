@@ -68,7 +68,7 @@ main { padding-top: 40px; padding-bottom: 24px; }
 /* Items */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px; }
 .item { background: #fff; border-radius: 14px; overflow: hidden; border: 1px solid var(--card-border); display: flex; flex-direction: column; }
-.item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #E7EFE3; }
+.item img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #E7EFE3; }
 .item-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1; }
 .item-number { font-size: 14px; font-weight: 700; letter-spacing: 1px; color: var(--label); }
 .item-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }

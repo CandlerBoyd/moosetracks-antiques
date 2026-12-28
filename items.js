@@ -10,4 +10,11 @@
 //    photo: "images/item-001.jpg"
 //  },
 window.ITEMS = [
+  {
+    number: 1,
+    name: "Clayton's Pure Table Waters jug",
+    price: 52,
+    description: "Antique stoneware table water jug from England. Brown and cream glaze with black lettering and a spout at the base.",
+    photo: "images/item-001.jpg"
+  }
 ];
