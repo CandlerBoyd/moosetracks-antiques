@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moosetracks Antiques · Booth 20 at Payne Mill Antique Mall</title>
+  <meta name="description" content="Antiques for sale at Booth 20, Payne Mill Antique Mall, 342 Rose Ave, Macon, GA. Call the mall about any item.">
+  <meta property="og:title" content="Moosetracks Antiques">
+  <meta property="og:description" content="Antiques for sale at Booth 20, Payne Mill Antique Mall in Macon, GA.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/item-001.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div class="brand">
+        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8c-7 6-10 18-8 30 1 8 6 16 12 16 4 0 5-5 4-12-1-10-2-24-8-34z"/><path d="M42 8c7 6 10 18 8 30-1 8-6 16-12 16-4 0-5-5-4-12 1-10 2-24 8-34z"/></svg>
+        <h1>Moosetracks Antiques</h1>
+      </div>
+      <button type="button" class="share-btn" id="share-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8h16v-8"/><path d="M12 3v13"/><path d="M7 8l5-5 5 5"/></svg>
+        <span id="share-label">Share this page</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h2>For sale now</h2>
+      <p>See something you like? Call Payne Mill Antique Mall and give them Booth 20 and the item number.</p>
+    </div>
+
+    <form class="search" role="search" id="search-form">
+      <label for="item-search" class="visually-hidden">Search by item number or description</label>
+      <div class="search-field">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="item-search" type="search" placeholder="Search by item # or description" autocomplete="off">
+      </div>
+      <button type="button" class="clear-btn" id="clear-btn" hidden>Clear</button>
+    </form>
+
+    <div class="grid" id="items"></div>
+    <p class="no-results" id="no-results" hidden></p>
+  </main>
+
+  <footer class="wrap site-footer">
+    <div class="footer-row">
+      <div class="footer-info">
+        <strong>Booth 20 at Payne Mill Antique Mall</strong>
+        <span>342 Rose Ave, Macon, GA 31204 · All pickups at the mall</span>
+      </div>
+      <a class="btn" href="tel:+14787413821">Call Payne Mill: (478) 741-3821</a>
+    </div>
+  </footer>
+
+  <script src="items.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
