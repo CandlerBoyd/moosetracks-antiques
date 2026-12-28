@@ -6,6 +6,29 @@
   var clearBtn = document.getElementById("clear-btn");
   var noResults = document.getElementById("no-results");
 
+  // Share button: uses the phone's share sheet, or copies the link on a computer.
+  var shareBtn = document.getElementById("share-btn");
+  var shareLabel = document.getElementById("share-label");
+  shareBtn.addEventListener("click", function () {
+    var data = { title: "Moosetracks Antiques", text: "Antiques at Booth 20, Payne Mill Antique Mall", url: location.href };
+    if (navigator.share) {
+      navigator.share(data).catch(function () {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(location.href).then(function () {
+        shareLabel.textContent = "Link copied!";
+        setTimeout(function () { shareLabel.textContent = "Share this page"; }, 2500);
+      });
+    }
+  });
+
+  if (!items.length) {
+    document.getElementById("search-form").hidden = true;
+    var empty = document.getElementById("no-results");
+    empty.hidden = false;
+    empty.textContent = "New items are on their way. In the meantime, stop by Booth 20 at Payne Mill Antique Mall to see what's in the booth.";
+    return;
+  }
+
   function pad(n) { return String(n).padStart(3, "0"); }
 
   function el(tag, cls, text) {
@@ -66,18 +89,4 @@
   document.getElementById("search-form").addEventListener("submit", function (e) { e.preventDefault(); });
   clearBtn.addEventListener("click", function () { input.value = ""; filter(); input.focus(); });
 
-  // Share button: uses the phone's share sheet, or copies the link on a computer.
-  var shareBtn = document.getElementById("share-btn");
-  var shareLabel = document.getElementById("share-label");
-  shareBtn.addEventListener("click", function () {
-    var data = { title: "Moosetracks Antiques", text: "Antiques at Booth 20, Payne Mill Antique Mall", url: location.href };
-    if (navigator.share) {
-      navigator.share(data).catch(function () {});
-    } else if (navigator.clipboard) {
-      navigator.clipboard.writeText(location.href).then(function () {
-        shareLabel.textContent = "Link copied!";
-        setTimeout(function () { shareLabel.textContent = "Share this page"; }, 2500);
-      });
-    }
-  });
 })();
